@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# YOLO
+runs/
+*.pt
+*.onnx
+
+# Data
+test/
+train/
+val/
+
+# Virtual environment
+.venv/
+venv/
+
+# Windows
+Thumbs.db
+*.log
+
+# Submission
+submission.csv
